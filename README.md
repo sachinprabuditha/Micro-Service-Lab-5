@@ -26,7 +26,7 @@ API Gateway :8080
 
 ```bash
 # Clone and navigate to project root
-git clone <your-repo-url>
+git clone https://github.com/sachinprabuditha/Micro-Service-Lab-5.git
 cd microservices-lab
 
 # Build and start all services
